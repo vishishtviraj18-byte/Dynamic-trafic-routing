@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamic Traffic Routing — Pro Blue</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="app-header blue">
+    <div class="brand">🚦 Dynamic Traffic Routing</div>
+    <div class="search-container">
+      <input id="fromInput" type="text" placeholder="From: type a place (e.g., Kharar)" autocomplete="off"/>
+      <button id="swapBtn" class="swap" title="Swap start & destination">⇄</button>
+      <input id="toInput" type="text" placeholder="To: type a place (e.g., India Gate, Delhi)" autocomplete="off"/>
+      <button id="routeBtn" class="primary">Find Route</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <div class="card">
+        <h3>Trip Summary</h3>
+        <div><b>Start:</b> <span id="startName">—</span></div>
+        <div><b>End:</b> <span id="endName">—</span></div>
+        <div class="metrics">
+          <div class="pill"><b>Distance</b><div id="dist">—</div></div>
+          <div class="pill"><b>Time</b><div id="time">—</div></div>
+          <div class="pill"><b>Traffic</b><div id="trafficLevel">—</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Directions</h3>
+        <div id="directions"></div>
+      </div>
+    </aside>
+
+    <div id="map"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
