@@ -18,7 +18,7 @@
 
 | Feature | Description |
 |---------|-------------|
-| 🗺️ **Interactive Map** | Leaflet.js map powered by OpenStreetMap tiles |
+| 🗺️ **Interactive Map* | Leaflet.js map powered by OpenStreetMap tiles |
 | 📍 **Click-to-Set Points** | Click map to set start 🟢 and end 🔴 locations |
 | 🔍 **Place Name Search** | Type any city/address to geocode via Nominatim API |
 | 🔄 **Swap Locations** | One-click swap of start and end points |
